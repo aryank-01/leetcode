@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/aryank-01/leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,4 +28,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
+## Two Pointers
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
