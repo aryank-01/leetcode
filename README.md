@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/aryank-01/leetcode/tree/master/0001-two-sum) |
 | [0054-spiral-matrix](https://github.com/aryank-01/leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/aryank-01/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -37,9 +38,11 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/aryank-01/leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/aryank-01/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Matrix
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/aryank-01/leetcode/tree/master/0054-spiral-matrix) |
+| [0059-spiral-matrix-ii](https://github.com/aryank-01/leetcode/tree/master/0059-spiral-matrix-ii) |
 <!---LeetCode Topics End-->
