@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aryank-01/leetcode/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/aryank-01/leetcode/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/aryank-01/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aryank-01/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aryank-01/leetcode/tree/master/0059-spiral-matrix-ii) |
@@ -24,6 +25,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/aryank-01/leetcode/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -36,6 +38,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/aryank-01/leetcode/tree/master/0015-3sum) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Simulation
 |  |
