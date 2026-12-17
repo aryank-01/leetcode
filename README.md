@@ -19,12 +19,14 @@
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aryank-01/leetcode/tree/master/0229-majority-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryank-01/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2965-find-missing-and-repeated-values](https://github.com/aryank-01/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aryank-01/leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/aryank-01/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aryank-01/leetcode/tree/master/0229-majority-element-ii) |
+| [2965-find-missing-and-repeated-values](https://github.com/aryank-01/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -69,6 +71,7 @@
 | [0048-rotate-image](https://github.com/aryank-01/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/aryank-01/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/aryank-01/leetcode/tree/master/0059-spiral-matrix-ii) |
+| [2965-find-missing-and-repeated-values](https://github.com/aryank-01/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -79,6 +82,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/aryank-01/leetcode/tree/master/0048-rotate-image) |
+| [2965-find-missing-and-repeated-values](https://github.com/aryank-01/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Quicksort
 |  |
 | ------- |
