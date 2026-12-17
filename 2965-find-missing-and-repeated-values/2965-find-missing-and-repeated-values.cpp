@@ -2,6 +2,7 @@ class Solution {
 public:
     vector<int> findMissingAndRepeatedValues(vector<vector<int>>& grid) {
         int n=grid[0].size();
+        vector<int> arr;
         int sum=((n*n)*((n*n)+1))/2;
         map<int,int> mp;     
         int dup;
@@ -17,7 +18,8 @@ public:
         }
 
         int missing=(sum-gridsum)+dup;
- 
-        return {dup,missing};
+        arr.push_back(dup);
+        arr.push_back(missing);
+        return arr;
     }
 };
