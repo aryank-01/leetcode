@@ -1,6 +1,6 @@
 # leetcode
 <!---LeetCode Topics Start-->
-# LeetCode Topics
+# LEETCODE PRACTICE
 ## Array
 |  |
 | ------- |
